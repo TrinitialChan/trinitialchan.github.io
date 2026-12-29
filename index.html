@@ -1,176 +1,229 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
   <head>
-	<meta name="generator" content="Hugo 0.58.3" />
-    <title>三原的HUGO站点</title>
-    
-      <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<meta name="revised" content="2019-10-25T16:34:33 CST">
-<title>TrinitialChan :: 三原的HUGO站点</title>
-<link rel="shortcut icon" href="/images/favicon.png" type="image/x-icon" />
-<link href="/css/nucleus.css" rel="stylesheet">
-<link href="/css/font-awesome.min.css" rel="stylesheet">
-<link href="/css/hybrid.css" rel="stylesheet">
-<link href="/css/featherlight.min.css" rel="stylesheet">
-<link href="/css/auto-complete.css" rel="stylesheet">
-<link href="/theme-original/style.css" rel="stylesheet">
-
-<link rel="stylesheet" href="/css/bootstrap.min.css">
-<script src="/js/jquery-2.x.min.js"></script>
-<style type="text/css">
-  :root #header + #content > #left > #rlblock_left {
-    display:none !important;
-  }
-</style>
-<meta name="description" content="">
-
-
-    
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TrinitialChan</title>
+    <meta
+      name="description"
+      content="TrinitialChan 的个人主页 — 关注 AI、开源协作与自动化流水线建设。"
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate icon" href="images/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/fonts.css" />
   </head>
-  <body data-url="/">
-    
-      <div id="headermain"></div>
-<nav id="sidebar" class="showVisitedLinks">
 
-
-
-<div class="highlightable">
-  <div id="header-wrapper">
-    <div id="header">
-      
-	
-  
-    <a class="baselink" href="https://trinitialchan.github.io/">三原的HUGO站点</a>
-  
-
-
-    </div>
-        <div class="searchbox">
-		    <label for="search-by"><i class="fa fa-search"></i></label>
-		    <input data-search-input id="search-by" type="text" placeholder="Search...">
-		    <span data-search-clear=""><i class="fa fa-close"></i></span>
-		</div>
-		<script type="text/javascript" src="/js/lunr.min.js"></script>
-		<script type="text/javascript" src="/js/auto-complete.js"></script>
-		<script type="text/javascript">
-        
-            var baseurl = "https:\/\/trinitialchan.github.io\/";
-        
-		</script>
-		<script type="text/javascript" src="/js/search.js"></script>
-  </div>
-
-      <ul class="topics">
-            <li data-nav-id="/" class="dd-item">
-            <a href="/"><i class="fa fa-fw fa-home"></i></a>
-            </li>
-    <li data-nav-id="https://trinitialchan.github.io/post/" class="dd-item haschildren
-        ">
-      <div>
-      <a href="/post/">Posts</a><i class="fa fa-angle-right fa-lg category-icon"></i><i class="fa fa-circle-thin read-icon"></i>
-      </div>
-        <ul>
-      <li data-nav-id="https://trinitialchan.github.io/post/second/" class="dd-item">
-        <div>
-          <a href="/post/second/">
-            Second
-          </a><i class="fa fa-circle-thin read-icon"></i>
-        </div>
-    </li>
-      <li data-nav-id="https://trinitialchan.github.io/post/first/" class="dd-item">
-        <div>
-          <a href="/post/first/">
-            First
-          </a><i class="fa fa-circle-thin read-icon"></i>
-        </div>
-    </li>
+  <body id="top">
+    <header>
+      <nav aria-label="主导航">
+        <ul class="menu">
+          <li>
+            <a href="#top" title="首页">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 10.5 12 3l9 7.5" />
+                <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+              </svg>
+              <span>首页</span>
+            </a>
+          </li>
+          <li>
+            <a href="#projects" title="项目与实践">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="m8 10 2.5 2.5L8 15" />
+                <path d="M13 15h3" />
+              </svg>
+              <span>项目</span>
+            </a>
+          </li>
+          <li>
+            <a href="#archive" title="归档与旧站">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+              </svg>
+              <span>归档</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/TrinitialChan" target="_blank" rel="noopener noreferrer" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.42.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </li>
         </ul>
-    </li>
+        <hr />
+      </nav>
+    </header>
 
+    <main>
+      <section class="intro-section" aria-label="个人简介">
+        <div class="avatar-box">
+          <img
+            src="assets/avatar.jpg"
+            alt="TrinitialChan 的头像"
+            width="160"
+            height="160"
+            draggable="false"
+          />
+          <span class="avatar-caption">@TrinitialChan</span>
+        </div>
 
+        <h1>TrinitialChan</h1>
 
-        <section id="shortcuts">
-                <li class="" role=""><h3>More</h3><a href="https://github.com/vjeantet/hugo-theme-docdock" target="_blank" rel="noopener"><i class='fa fa-github'></i> <label>Github repo</label></a></li>
-                <li class="" role=""><a href="https://github.com/vjeantet/hugo-theme-docdock/archive/master.zip" target="_blank" rel="noopener"><i class='fa fa-cloud-download'></i> <label>Download</label></a></li>
-                <li class="" role=""><a href="https://gohugo.io/" target="_blank" rel="noopener"><i class='fa fa-bookmark'></i> <label>Hugo Documentation</label></a></li>
-                <li class="" role=""><a href="/credits" target="_blank" rel="noopener"><i class='fa fa-bullhorn'></i> <label>Credits</label></a></li>
-        </section>
-            <a id="clear-history" class="" href="#" data-clear-history-toggle=""><i class="fa  fa-history"></i> Clear History</a>
+        <p>
+          你好，我是 TrinitialChan，一名关注人工智能应用、开源协作与自动化流水线建设的开发者。
+          平时喜欢用工程化与自动化手段解决实际的内容生产与日常效率问题，欢迎通过
+          <a href="https://github.com/TrinitialChan" target="_blank" rel="noopener noreferrer">GitHub</a>
+          交流联系。
+        </p>
 
-    <hr />
-    <li></li>
-    
-    </ul>
+        <p>目前主要关注以下方向：</p>
 
- <section id="footer">
-    </section>
-  </div>
-</nav>
+        <ul class="focus-list">
+          <li>
+            <strong>AI 与智能体应用（AI &amp; Agents）</strong>
+            <br />
+            <em>关注大语言模型应用、AI 编程工具链及多智能体工作流实践。</em>
+          </li>
+          <li>
+            <strong>自动化流水线（Automation Pipelines）</strong>
+            <br />
+            <em>围绕资讯整理、多媒体处理与内容发布等场景，搭建端到端自动化链路。</em>
+          </li>
+          <li>
+            <strong>开源协作（Open Source）</strong>
+            <br />
+            <em>在 <a href="https://github.com/TrinitialChan" target="_blank" rel="noopener noreferrer">github.com/TrinitialChan</a> 参与开源社区探索、二次开发与实践分享。</em>
+          </li>
+        </ul>
+      </section>
 
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">
+          <svg class="heading-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="12 2 2 7 12 12 22 7 12 2" />
+            <polyline points="2 17 12 22 22 17" />
+            <polyline points="2 12 12 17 22 12" />
+          </svg>
+          项目与实践
+          <span class="section-sub">Projects</span>
+        </h2>
 
+        <div class="entry-item">
+          <div class="entry-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="3" width="16" height="14" rx="2.5" />
+              <path d="M4 11h16" />
+              <path d="M12 3v8" />
+              <circle cx="8" cy="14" r="1" fill="currentColor" stroke="none" />
+              <circle cx="16" cy="14" r="1" fill="currentColor" stroke="none" />
+              <path d="m7 21 2-4" />
+              <path d="m17 21-2-4" />
+            </svg>
+          </div>
+          <div class="entry-body">
+            <ul>
+              <li>
+                <p>杭州轨交主题微信公众号 · 自动化内容流水线</p>
+                <blockquote>
+                  <p>
+                    面向杭州轨道交通资讯场景，搭建信息采集、结构化整理、排版与公众号内容生产的自动化工作流。
+                  </p>
+                </blockquote>
+              </li>
+            </ul>
+          </div>
+        </div>
 
-<section id="body">
-<div id="overlay"></div>
-<div class="padding highlightable">
+        <div class="entry-item">
+          <div class="entry-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2.5" y="5" width="19" height="14" rx="2" />
+              <polygon points="10 9.5 15 12 10 14.5 10 9.5" fill="currentColor" stroke="none" />
+            </svg>
+          </div>
+          <div class="entry-body">
+            <ul>
+              <li>
+                <p>短视频本地化 · 跨语言自动化处理管线</p>
+                <blockquote>
+                  <p>
+                    围绕短视频多语种本地化需求，串联语音识别、文本翻译、字幕生成与配音合成的自动化处理流水线。
+                  </p>
+                </blockquote>
+              </li>
+            </ul>
+          </div>
+        </div>
 
+        <div class="entry-item">
+          <div class="entry-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
+          </div>
+          <div class="entry-body">
+            <ul>
+              <li>
+                <p>开源社区参与与 AI 工具链实践</p>
+                <blockquote>
+                  <p>
+                    在
+                    <a href="https://github.com/TrinitialChan" target="_blank" rel="noopener noreferrer">GitHub (@TrinitialChan)</a>
+                    持续跟进并参与 AI 编程助手、多智能体工具与各类效率开源项目。
+                  </p>
+                </blockquote>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
 
-<div id="body-inner">
-  
+      <section id="archive" aria-labelledby="archive-heading">
+        <h2 id="archive-heading">
+          <svg class="heading-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="8" y1="13" x2="16" y2="13" />
+            <line x1="8" y1="17" x2="13" y2="17" />
+          </svg>
+          归档与链接
+          <span class="section-sub">Archive &amp; Links</span>
+        </h2>
 
+        <p class="muted">
+          原 2019 年 Hugo 静态站点内容均已完整保留，可通过以下入口访问：
+        </p>
 
+        <ul class="archive-list">
+          <li>
+            <a href="https://github.com/TrinitialChan" target="_blank" rel="noopener noreferrer">GitHub · @TrinitialChan</a>
+            <span class="muted"> — 个人公开仓库与近期开源活动</span>
+          </li>
+          <li>
+            <a href="post/">历史文章目录（/post/）</a>
+            <span class="muted">
+              — 早期 Hugo 站点归档（包含
+              <a href="post/first/">First</a>、<a href="post/second/">Second</a>）
+            </span>
+          </li>
+          <li>
+            <a href="legacy/index.html">旧版首页备份（legacy/index.html）</a>
+            <span class="muted"> — 改版前的原站点根页面快照</span>
+          </li>
+        </ul>
+      </section>
+    </main>
 
-    
-    
-    
-<span id="sidebar-toggle-span">
-<a href="#" id="sidebar-toggle" data-sidebar-toggle=""><i class="fa fa-bars"></i> navigation</a>
-</span>
-           
-	
-		<h1>Customize your own home page</h1>
-		<p>
-		  The site is working. Don't forget to customize this homepage with your own. You typically have 2 choices :
-		</p>
-		<ul>
-		  <li><b>1. </b> Create an _index.md document in the content folder</li>
-		  <li><b>2. </b> Configure your server to automatically redirect this home page to one of your documentation pages</li>
-		</ul>
-	
-	<p><i class="fa fa-heart fa-4x"></i></p>
-
-
-
-    
-    
-          <footer class=" footline" >
-	
-</footer>
-  </div>
-</div>
-
-<div id="navigation">
-<a class="nav nav-next" href="/post/" title="Posts" style="margin-right: 0px;"><label>Posts</label><i class="fa fa-chevron-right"></i></a></div>
-
-</section>
-<div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
-  <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
-</div>    
-
-<script src="/js/clipboard.min.js"></script>
-<script src="/js/featherlight.min.js"></script>
-<script src="/js/html5shiv-printshiv.min.js"></script>
-
-<script src="/js/modernizr.custom.71422.js"></script>
-<script src="/js/docdock.js"></script>
-<script src="/theme-original/script.js"></script>
-
-
-    
-
-    
-    
-
-    
+    <footer>
+      <hr />
+      <p>
+        &copy; <a href="https://github.com/TrinitialChan" target="_blank" rel="noopener noreferrer">TrinitialChan</a>
+      </p>
+    </footer>
   </body>
 </html>
