@@ -1,0 +1,11 @@
+body {
+  font-family: Optima, Candara, Calibri, "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", Arial,
+    sans-serif;
+}
+
+code,
+pre {
+  font-family: "Lucida Console", Monaco, "Cascadia Mono", Consolas, monospace;
+  font-size: 85%;
+}
